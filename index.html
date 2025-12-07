@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--Favicon-->
+    <link rel="shortcut icon" href="images/favicon.jpeg" type="image/x-icon">
+    <!--Bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!--fontawesome-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    
+
+    <!--Custom links-->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="100">
+    <!--Navbar section-->
+    <header class="header_wrapper shadow-lg">
+        <nav class="navbar navbar-expand-lg ">
+            <div class="container">
+                <a class="navbar-brand text-dark" href="index.html">
+                    <img src="images/logo.png" alt="logo" class="img-fluid" style="height: 50px;"> 
+                    <span class="fs-2 fw-bold ms-2">Brawto</span>
+                    
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars-staggered navbar-toggler-icon"></i>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="menu.html">Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="signup.html">Signup</a>
+                        </li>
+                        <li class="nav-item mt-3 mt-lg-0">
+                            <a class="main-btn text-dark" href="menu.html">Order</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Exact Slider Section -->
+    <div class="slider-container">
+        <div class="slide">
+            <div class="item" style="background-image: url('images/back2.png');">
+                <div class="content">
+                    <div class="name text-white">Brewed for <br>YourMoments</div>
+                    <div class="description  text-white  fw-bold">Good days start with great coffee vibes.</div>
+                   
+                </div>
+            </div>
+
+            <div class="item" style="background-image: url('images/cups.jpg');">
+                <div class="content">
+                    <div class="name text-white">Awaken Your Senses</div>
+                    <div class="description text-white  fw-bold">Let the aroma lift your mood <br>instantly.</div>
+                    
+                </div>
+            </div>
+
+            <div class="item" style="background-image: url('images/slid.jpg');">
+                <div class="content">
+                    <div class="name text-white">Sip • Relax • Repeat </div>
+                    <div class="description text-white  fw-bold">Because you deserve a peaceful coffee break.</div>
+                   
+                </div>
+            </div>
+
+            <div class="item" style="background-image: url('images/blog.jpg');">
+                <div class="content">
+                    <div class="name text-white">Taste the Magic</div>
+                    <div class="description text-white  fw-bold">Every sip feels like a warm, cozy moment.</div>
+                    
+                </div>
+            </div>
+
+            <div class="item" style="background-image: url('images/—Pngtree—barista\ pouring\ steamed\ milk\ into_19670063.jpg');">
+                <div class="content">
+                    <div class="name text-white">Your Daily Happiness</div>
+                    <div class="description text-white  fw-bold">A perfect little moment of joy in every sip.</div>
+                    
+                </div>
+            </div>
+
+            <div class="item" style="background-image: url('images/equipment.jpg');">
+                <div class="content">
+                    <div class="name text-white">Made With Love</div>
+                    <div class="description text-white fw-bold">Every cup crafted to bring a <br>smile.</div>
+                  
+                </div>
+            </div>
+        </div>
+
+        <div class="slider-button">
+            <button class="prev"><i class="fa-solid fa-arrow-left"></i></button>
+            <button class="next"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </div>
+
+    <!--Home Introduction-->
+
+    <section id="about" class="about_wrapper">
+   <div class="container-fluid ">
+        <div class="row">
+             <div class="section-title">
+                <h1 class="display-4  text-center head">EVERY CUP TELLS A STORY</h1>
+            </div>
+            </div>
+        </div>
+
+    <div class="container">
+          <div id="container" class="fix">	
+	
+	<div class="product-details">
+		
+	<h1 class="new fw-bold text-dark">Everyday Brew</h1>
+	<span class="hint-star star">
+		<i class="fa fa-star" aria-hidden="true"></i>
+		<i class="fa fa-star" aria-hidden="true"></i>
+		<i class="fa fa-star" aria-hidden="true"></i>
+		<i class="fa fa-star" aria-hidden="true"></i>
+		
+	</span>
+		
+			<p class="information text-dark">"Our beans are carefully sourced, lovingly roasted, and brewed with passion.
+Sip the tradition, taste the love, and celebrate the joy of coffee with us."</p>
+
+</div>
+	
+<div class="product-image">
+	
+	<img src="images/beans.jpg" alt="" style="width: 100%;">
+	
+
+<div class="info text-white">
+	<h2 class="ik text-white"> Description</h2>
+	<ul>
+		<li><strong>Roast Level : </strong>Medium–Dark </li>
+		<li><strong>Flavor Notes: </strong>Chocolate, warm spices, caramel sweetness</li>
+		<li><strong>Aroma: </strong>Rich, festive, and comforting</li>
+		<li><strong>Freshness: </strong>Small-batch roasted</li>
+		
+	</ul>
+</div>
+</div>
+
+</div>
+
+
+
+        </div>
+</section>
+
+<!--information about-->
+
+<div class="container-fluid py-5">
+        <div class="container">
+            <div class="section-title">
+                <h1 class="display-4  text-center head">Serving Since 1950</h1>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 py-0 py-lg-5">
+                    <h1 class="mb-3">Our Story</h1>
+                    <h5 class="mb-3">Since 1950, our journey has been fueled by a simple passion — to craft the perfect cup of coffee for every soul who walks through our doors.</h5>
+
+                    <p >What started as a humble space has grown into a place where memories are brewed, conversations flow, and flavors tell stories.
+
+Over the decades, we’ve remained committed to quality and authenticity.
+Every bean is hand-selected, every roast perfected, and every cup prepared with care — just the way our founders envisioned.
+Our legacy is built on consistency, love, and a timeless dedication to delivering exceptional coffee.</p>
+
+
+                    <a href="about.html" class="btn btn-secondary bg-dark font-weight-bold py-2 px-4 mt-2">Learn More</a>
+                </div>
+
+                <!--center 3d card-->
+                 <div class="col-lg-4 d-flex justify-content-center py-0 py-lg-5">
+                <!-- <a href="https://www.mythrillfiction.com/the-dark-rider" alt="Mythrill" target="_blank"> -->
+                    <div class="card-3d">
+                        <div class="wrapper">
+                            <img src="images/pngegg.png" class="cover-image" />
+                        </div>
+                        <img src="images/letter.png" class="title" />
+                        <img src="images/seed.png" class="character" />
+                    </div>
+                </a>
+            </div>
+                  
+
+
+                <!--3d card end-->
+
+
+                <div class="col-lg-4 py-0 py-lg-5">
+                    <h1 class="mb-3">Our Vision</h1>
+                    <p class="vision ">Our vision is to create a space where authentic flavors, thoughtful craftsmanship, and heartfelt hospitality come together.
+We aim to elevate the coffee experience with premium beans, expert roasting, and a commitment to excellence in every detail.</p>
+                    <h5 class="mb-4 "><i class="fa fa-check text-dark mr-3"></i>Delivering consistent, exceptional quality</h5>
+                    <h5 class="mb-4"><i class="fa fa-check text-dark mr-3"></i>Supporting ethical and sustainable sourcing</h5>
+                    <h5 class="mb-4  "><i class="fa fa-check text-dark mr-3"></i>Creating a warm, welcoming atmosphere for every guest</h5>
+                    <!-- <a href="" class="btn btn-primary font-weight-bold py-2 px-4 mt-2">Learn More</a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!--service card-->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="section-title">
+               
+                <h1 class="display-4   text-center head">Moments in Every Sip</h1>
+            </div>
+        </div>
+    </div>
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <!-- Card Stack -->
+        <section class="card-stack-section">
+            <input class="sr-only" id="card-1" type="radio" name="panel" checked />
+            <input class="sr-only" id="card-2" type="radio" name="panel" />
+            <input class="sr-only" id="card-3" type="radio" name="panel" />
+
+            <article class="card card-1" id="article-1">
+                <header class="card-header">
+                    <h2 class="card-title">Quiet Morning</h2>
+                    <label for="card-2" class="card-toggle">&#10539;</label>
+                </header>
+                <div class="card-content">
+                    <img src="images/kindpng_571963.png" alt="watch tower" class="card-image">
+                    <div class="card-poem">
+                        <p class="card-text">
+                            A gentle start wrapped in warmth,<br>
+                            The first sip settles the day into place—soft light through the window,<br>
+                            the calm hum of a waking world,<br>
+                            and a cup that invites you to breathe a little slower.
+                        </p>
+                        <!-- Rest of the poem content -->
+                    </div>
+                </div>
+            </article>
+
+            
+
+            <article class="card card-2" id="article-2">
+                <header class="card-header">
+                    <h5 class="card-title">Coffee & Rain</h5>
+                    <label for="card-3" class="card-toggle">&#10539;</label>
+                </header>
+                <div class="card-content">
+                    <img src="images/rain & coffee.jpg" alt="forest mist" class="card-image">
+                    <div class="card-poem">
+                        <p class="card-text">
+                            Where comfort meets the rhythm of the clouds.<br>
+                            Raindrops tap the glass as rich aroma fills the air.<br>
+                            Each sip feels like a pause from everything outside,<br>
+                            a warm shelter in a world of grey.
+                        </p>
+                        <!-- Rest of the poem content -->
+                    </div>
+                </div>
+            </article>
+
+            <article class="card card-3" id="article-3">
+                <header class="card-header">
+                    <h2 class="card-title">Evening Pour</h2>
+                    <label for="card-1" class="card-toggle">&#10539;</label>
+                </header>
+                <div class="card-content">
+                    <img src="images/evening coffee.jpg" alt="computer" class="card-image">
+                    <div class="card-poem">
+                        <p class="card-text">
+                            A slow unwind in the glow of the fading day.<br>
+                            As the sun dips low,<br>
+                            the cup takes on a deeper meaning—smooth, steady, and soothing.<br>
+                            A perfect companion for reflection and unhurried moments.
+                        </p>
+                        <!-- Rest of the poem content -->
+                    </div>
+                </div>
+            </article>
+        </section>
+    </section>
+
+
+
+      <!-- menu cards -->
+<div class="container-fluid pt-5 pb-5" style="background-color: var(--light-color);">
+    <div class="container">
+        <div class="container-fluid ">
+    <div class="row">
+         <div class="section-title">
+            <h1 class="display-4 text-white text-center head">Indulge in Our Signature <br>Hot & Cold Coffees</h1>
+        </div>
+        </div>
+    </div>
+        
+        <div class="row">
+            <div class="col-lg-6 mb-5">
+                <h2 class="menu-category "><i class="fas fa-mug-hot coffee-icon"></i>Hot Coffee</h2>
+                
+                <!-- HOT COFFEE 1 -->
+                <div class="menu-item position-relative">
+                    <div class="row align-items-center">
+                         <div class="col-md-3">
+                            <span class="badge-popular">Popular</span>
+                            <img class="menu-img" src="images/Classic Cappuccino.png" alt="Cappuccino">
+                        </div>
+                        <div class="col-md-7">
+                            <h4 class="item-name">Cappuccino</h4>
+                            <p class="item-description text-dark">A perfect blend of espresso, steamed milk, and foamed milk—smooth, warm, and comforting.</p>
+                        </div>
+                        <div class="col-md-2 text-end">
+                            <span class="menu-price">Rs:550</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- HOT COFFEE 2 -->
+                <div class="menu-item">
+                    <div class="row align-items-center">
+                        <div class="col-md-3">
+                            <img class="menu-img" src="images/latte.png" alt="Latte">
+                        </div>
+                        <div class="col-md-7">
+                            <h4 class="item-name">Latte</h4>
+                            <p class="item-description text-dark">Rich espresso mixed with creamy steamed milk, topped with light foam. A café classic.</p>
+                        </div>
+                        <div class="col-md-2 text-end">
+                            <span class="menu-price">Rs:600</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- HOT COFFEE 3 -->
+                <div class="menu-item">
+                    <div class="row align-items-center">
+                        <div class="col-md-3">
+                            <img class="menu-img" src="images/hot mocha.png" alt="Mocha">
+                        </div>
+                        <div class="col-md-7">
+                            <h4 class="item-name">Mocha</h4>
+                            <p class="item-description text-dark">A delicious mix of espresso, chocolate, and steamed milk. Sweet, bold, and irresistible.</p>
+                        </div>
+                        <div class="col-md-2 text-end">
+                            <span class="menu-price">Rs:650</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- COLD COFFEE SECTION -->
+            <div class="col-lg-6 mb-5">
+                <h2 class="menu-category "><i class="fas fa-glass-whiskey coffee-icon"></i>Cold Coffee</h2>
+                
+                <!-- COLD COFFEE 1 -->
+                <div class="menu-item">
+                    <div class="row align-items-center">
+                        <div class="col-md-3">
+                            <img class="menu-img" src="images/cold brew.png" alt="Cold Brew">
+                        </div>
+                        <div class="col-md-7">
+                            <h4 class="item-name">Cold Brew</h4>
+                            <p class="item-description text-dark">Slow-steeped for 12 hours, resulting in a smooth, bold, and naturally sweet chilled coffee.</p>
+                        </div>
+                        <div class="col-md-2 text-end">
+                            <span class="menu-price">Rs:550</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- COLD COFFEE 2 -->
+                <div class="menu-item position-relative">
+                    <div class="row align-items-center">
+                        <div class="col-md-3">
+                            <span class="badge-popular">New</span>
+                            <img class="menu-img" src="images/iced latte.png" alt="Iced Latte">
+                        </div>
+                        <div class="col-md-7">
+                            <h4 class="item-name text-dark">Iced Latte</h4>
+                            <p class="item-description text-dark">A refreshing chilled latte made with espresso, cold milk, and ice. Light and energizing.</p>
+                        </div>
+                        <div class="col-md-2 text-end">
+                            <span class="menu-price">Rs:600</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- COLD COFFEE 3 -->
+                <div class="menu-item">
+                    <div class="row align-items-center">
+                        <div class="col-md-3">
+                            <img class="menu-img" src="images/frappe.png" alt="Frappe">
+                        </div>
+                        <div class="col-md-7">
+                            <h4 class="item-name">Frappe</h4>
+                            <p class="item-description text-dark">A creamy blended coffee with ice, sugar, and milk—perfectly smooth and café-style.</p>
+                        </div>
+                        <div class="col-md-2 text-end">
+                            <span class="menu-price">Rs:650</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-4">
+           <a href="menu.html" class="btn btn-secondary bg-dark font-weight-bold py-2 px-4 mt-2">Learn More</a>
+        </div>
+    </div>
+</div>
+
+
+    
+    <!--Review cards-->
+    
+    <div class="row">
+             <div class="section-title">
+                <h1 class="display-4 text-white text-center head">Meet the People <br>Behind the Cup</h1>
+            </div>
+            </div>
+
+   <div class="container py-5 ">
+        <div class="row  ">
+            <!-- Each card gets its own responsive column -->
+            <div class="col-xxl-3 col-md-6 col-12 mb-4 ">
+                <div class="profile-card ">
+                    <div class="content">
+                        <div class="img">
+                            <img src="images/manager.png" alt="Luis Molina">
+                        </div>
+                        <div class="cardContent">
+                            <h3>Hassan<br><span>Head Barista</span></h3>
+                        </div>
+                    </div>
+                    <div class="sci">
+                        <p class="review text-muted">"Crafts each cup with precision, passion, and a deep love for the perfect brew."</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-xxl-3 col-md-6 col-12 mb-4">
+                <div class="profile-card">
+                    <div class="content">
+                        <div class="img">
+                            <img src="images/expert.png" alt="Someone Else">
+                        </div>
+                        <div class="cardContent">
+                            <h3>Faris<br><span>Pastry Artisan</span></h3>
+                        </div>
+                    </div>
+                    <div class="sci">
+                        <p class="review text-muted">"Creates freshly baked treats that pair beautifully with every sip."</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-xxl-3 col-md-6 col-12 mb-4">
+                <div class="profile-card">
+                    <div class="content">
+                        <div class="img">
+                            <img src="images/head.png" alt="Jane Smith">
+                        </div>
+                        <div class="cardContent">
+                            <h3>Kinza<br><span>Experience Designer</span></h3>
+                        </div>
+                    </div>
+                    <div class="sci">
+                        <p class="review text-muted">"Shapes the cozy ambiance and aesthetic that makes every visit feel like home."</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-xxl-3 col-md-6 col-12 mb-4">
+                <div class="profile-card">
+                    <div class="content">
+                        <div class="img">
+                            <img src="images/chef.png" alt="John Doe">
+                        </div>
+                        <div class="cardContent">
+                            <h3>Daniyal<br><span>Roast Specialist</span></h3>
+                        </div>
+                    </div>
+                    <div class="sci">
+                        <p class="review text-muted">"Selects and roasts beans with care to bring out their richest, warmest flavors."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+ <!-- Coffee Counter Component - Just copy and paste this section -->
+<div class="row">
+             <div class="section-title">
+                <h1 class="display-4 text-white text-center head">Moments That Define Us</h1>
+            </div>
+            </div>
+
+    <div class="coffee-counter">
+        <div class="counter-container">
+            <div class="counter-item">
+                <div class="counter-icon">
+                    <i class="fas fa-user-check"></i>
+                </div>
+                <div class="counter-number" id="coffee-counter-1">0</div>
+                <div class="counter-divider"></div>
+                <div class="counter-label">Warm Smiles Served</div>
+            </div>
+            
+            <div class="counter-item">
+                <div class="counter-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <div class="counter-number" id="coffee-counter-2">0</div>
+                <div class="counter-divider"></div>
+                <div class="counter-label">Connections Brewed</div>
+            </div>
+            
+            <div class="counter-item">
+                <div class="counter-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <div class="counter-number" id="coffee-counter-3">0</div>
+                <div class="counter-divider"></div>
+                <div class="counter-label">Five-Star Moments</div>
+            </div>
+            
+            <div class="counter-item">
+                <div class="counter-icon">
+                    <i class="fas fa-coffee"></i>
+                </div>
+                <div class="counter-number" id="coffee-counter-4">0</div>
+                <div class="counter-divider"></div>
+                <div class="counter-label">Breakfasts Enjoyed</div>
+            </div>
+        </div>
+    </div>
+   
+<!--booking-->
+<div class="row">
+             <div class="section-title">    
+                <h1 class="display-4  text-center head">Get in Touch With Us</h1>
+            </div>
+            </div>
+
+
+    <div class="wrap animate pop">
+	<div class="overlay">
+		<div class="overlay-content animate slide-left delay-2">
+			<h2 class="animate slide-left pop delay-4 text-white">Coffee</h2>
+			<p class="animate slide-left pop delay-5" style="color: white; margin-bottom: 2.5rem;">Bean & <em>Brew</em></p>
+		</div>
+		<div class="image-content animate slide delay-5"></div>
+		<div class="dots animate">
+			<div class="dot animate slide-up delay-6"></div>
+			<div class="dot animate slide-up delay-7"></div>
+			<div class="dot animate slide-up delay-8"></div>
+		</div>
+	</div>
+	<div class="text ">
+		        <div class="col-lg-12">
+            <div class="bg-light p-4 rounded shadow">
+                <h4 class="text-center mb-3 text-brown">
+                    <i class="fas fa-mug-hot me-2"></i>Contact Our Café
+                </h4>
+                <p class="text-center text-muted mb-4 small">
+                    Have questions about our coffee? Want to reserve a table? We'd love to hear from you!
+                </p>
+                
+                <form>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label small fw-bold">First Name</label>
+                            <input type="text" class="form-control form-control-sm" placeholder="John">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label small fw-bold">Last Name</label>
+                            <input type="text" class="form-control form-control-sm" placeholder="Doe">
+                        </div>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold">Email</label>
+                        <input type="email" class="form-control form-control-sm" placeholder="john@example.com">
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold">Phone</label>
+                        <input type="tel" class="form-control form-control-sm" placeholder="+1 (555) 123-4567">
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold">Inquiry Type</label>
+                        <select class="form-select form-select-sm">
+                            <option>General Inquiry</option>
+                            <option>Table Reservation</option>
+                            <option>Catering Services</option>
+                            <option>Feedback</option>
+                            <option>Wholesale Order</option>
+                        </select>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold">Message</label>
+                        <textarea class="form-control form-control-sm" rows="3" placeholder="Your message..."></textarea>
+                    </div>
+                    
+                    <div class="form-check mb-3">
+                        <input class="form-check-input" type="checkbox">
+                        <label class="form-check-label small">
+                            Subscribe to coffee updates
+                        </label>
+                    </div>
+                    
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-sm text-white" style="background-color: #6f4e37;">
+                            Send Message
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+	</div>
+</div>
+
+<!--Blog content-->
+
+<div class="row">
+    <div class="section-title">
+        <h1 class="display-4 text-center head mt-5">Rooted in History <br>Served With Heart</h1>
+    </div>
+</div>
+
+<div class="container card-container">
+    <div id="coffeeCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+        <div class="carousel-inner">
+
+            <!-- Espresso Card -->
+            <div class="carousel-item active">
+                <div class="coffee-card">
+                    <div class="card-image-container figure figure-espresso">
+                        <img class="coffee-img" src="images/slider2.jpg" alt="espresso">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-text mb-2">Expresso</h3>
+                        <p class="card-text">A concentrated form of coffee served in small, strong shots. This is the foundation for many coffee drinks. It's made by forcing pressurized hot water through finely-ground coffee beans.</p>
+                    </div>
+                    <div class="card-footer footer footer-espresso">
+                        <div class="coffee-detail">
+                            <h6>Caffeine Level</h6>
+                            <p>High</p>
+                        </div>
+                        <div class="coffee-detail">
+                            <h6>Best Paired With</h6>
+                            <p>Biscotti, Dark Chocolate</p>
+                        </div>
+                        <div class="coffee-detail">
+                            <h6>Brewing Time</h6>
+                            <p>25-30 seconds</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Latte Card -->
+            <div class="carousel-item">
+                <div class="coffee-card">
+                    <div class="card-image-container figure figure-latte">
+                        <img class="coffee-img" src="images/latte.png" alt="latte">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-text mb-2">Café Latte</h3>
+                        <p class="card-text">A coffee drink made with espresso and steamed milk. The term comes from the Italian caffè e latte, which means "coffee and milk". It's typically served in a tall glass and has a creamy, smooth texture.</p>
+                    </div>
+                    <div class="card-footer footer footer-latte">
+                        <div class="coffee-detail">
+                            <h6>Caffeine Level</h6>
+                            <p>Medium</p>
+                        </div>
+                        <div class="coffee-detail">
+                            <h6>Best Paired With</h6>
+                            <p>Croissants, Muffins</p>
+                        </div>
+                        <div class="coffee-detail">
+                            <h6>Milk Ratio</h6>
+                            <p>2:1 Milk to Espresso</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cappuccino Card -->
+            <div class="carousel-item">
+                <div class="coffee-card">
+                    <div class="card-image-container figure figure-cappuccino">
+                        <img class="coffee-img" src="images/Classic Cappuccino.png" alt="cappuccino">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-text mb-2">Cappuccino</h3>
+                        <p class="card-text">An espresso-based coffee drink that is traditionally prepared with steamed milk foam. It's typically smaller than a latte and has a thicker layer of microfoam, creating a stronger coffee flavor.</p>
+                    </div>
+                    <div class="card-footer footer footer-cappuccino">
+                        <div class="coffee-detail">
+                            <h6>Caffeine Level</h6>
+                            <p>Medium</p>
+                        </div>
+                        <div class="coffee-detail">
+                            <h6>Best Paired With</h6>
+                            <p>Biscotti, Scones</p>
+                        </div>
+                        <div class="coffee-detail">
+                            <h6>Foam Thickness</h6>
+                            <p>Thick Layer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ✨ New Coffee Card — Mocha -->
+            <div class="carousel-item">
+                <div class="coffee-card">
+                    <div class="card-image-container figure figure-mocha">
+                        <img class="coffee-img" src="images/hot mocha.png" alt="mocha">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-text mb-2">Mocha</h3>
+                        <p class="card-text">A rich blend of espresso, steamed milk, and chocolate. Mocha offers a sweet, silky profile that mixes bold coffee with creamy cocoa.</p>
+                    </div>
+                    <div class="card-footer footer footer-mocha">
+                        <div class="coffee-detail">
+                            <h6>Caffeine Level</h6>
+                            <p>Medium</p>
+                        </div>
+                        <div class="coffee-detail ">
+                            <h6>Best Paired With</h6>
+                            <p>Brownies, Chocolate Cookies</p>
+                        </div>
+                        <div class="coffee-detail">
+                            <h6>Flavor Note</h6>
+                            <p>Chocolate-Infused</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ✨ New Coffee Card — Americano -->
+            <div class="carousel-item">
+                <div class="coffee-card">
+                    <div class="card-image-container figure figure-americano">
+                        <img class="coffee-img" src="images/Iced Americano.png" alt="americano">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-text mb-2">Americano</h3>
+                        <p class="card-text">Made by diluting espresso with hot water, Americano offers a smoother cup while preserving bold espresso flavors.</p>
+                    </div>
+                    <div class="card-footer footer footer-americano">
+                        <div class="coffee-detail">
+                            <h6>Caffeine Level</h6>
+                            <p>High</p>
+                        </div>
+                        <div class="coffee-detail">
+                            <h6>Best Paired With</h6>
+                            <p>Butter Croissants, Shortbread</p>
+                        </div>
+                        <div class="coffee-detail">
+                            <h6>Strength</h6>
+                            <p>Bold & Smooth</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ✨ New Coffee Card — Flat White -->
+            <div class="carousel-item">
+                <div class="coffee-card">
+                    <div class="card-image-container figure figure-flatwhite">
+                        <img class="coffee-img" src="images/cream.jpg" alt="flat white">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-text mb-2">Flat White</h3>
+                        <p class="card-text">A velvety drink made with espresso and silky microfoam. Stronger than a latte but smoother than a cappuccino.</p>
+                    </div>
+                    <div class="card-footer footer footer-flatwhite">
+                        <div class="coffee-detail">
+                            <h6>Caffeine Level</h6>
+                            <p>Medium-High</p>
+                        </div>
+                        <div class="coffee-detail">
+                            <h6>Best Paired With</h6>
+                            <p>Banana Bread, Almond Biscotti</p>
+                        </div>
+                        <div class="coffee-detail">
+                            <h6>Milk Texture</h6>
+                            <p>Silky Microfoam</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ✨ New Coffee Card — Macchiato -->
+            <div class="carousel-item">
+                <div class="coffee-card">
+                    <div class="card-image-container figure figure-macchiato">
+                        <img class="coffee-img" src="images/iced caramel macchiato.png" alt="macchiato">
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-text mb-2">Macchiato</h3>
+                        <p class="card-text">An espresso “marked” with a small amount of milk foam. Strong, bold, and slightly creamy.</p>
+                    </div>
+                    <div class="card-footer footer footer-macchiato">
+                        <div class="coffee-detail">
+                            <h6>Caffeine Level</h6>
+                            <p>High</p>
+                        </div>
+                        <div class="coffee-detail">
+                            <h6>Best Paired With</h6>
+                            <p>Butter Cookies, Cannoli</p>
+                        </div>
+                        <div class="coffee-detail">
+                            <h6>Milk Amount</h6>
+                            <p>Light Dollop</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Carousel Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#coffeeCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#coffeeCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+
+    </div>
+</div>
+
+
+   <!--Footer-->
+       
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <!-- Brand Section -->
+                <div class="col-md-4 mb-4">
+                    <div class="footer-logo">Brauto Coffee</div>
+                    <p class="footer-tagline">Serving the finest coffee since 1950.<br>Experience the perfect blend of tradition and taste.</p>
+                    
+                    <div class="footer-divider"></div>
+                    
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Menu</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact & Updates Section -->
+                <div class="col-md-4 mb-4">
+                    <h3 class="footer-heading">Visit Us</h3>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-phone-alt me-2"></i> (123) 456-7890</p>
+                        <p><i class="fas fa-envelope me-2"></i> info@brautocoffee.com</p>
+                        <p><i class="fas fa-clock me-2"></i> Mon-Sun: 6:00 AM – 10:00 PM</p>
+                    </div>
+                    
+                    <div class="footer-divider"></div>
+                    
+                    <h3 class="footer-heading">Coffee Updates</h3>
+                    <p class="footer-updates">Subscribe get updates on new blends, special offers, and brewing tips.</p>
+                    <form class="subscribe-form">
+                        <input type="email" class="subscribe-input" placeholder="Your email address">
+                        <button type="submit" class="subscribe-btn">Subscribe</button>
+                    </form>
+                </div>
+                
+                <!-- Map Section -->
+                <div class="col-md-4 mb-4">
+                    <h3 class="footer-heading">Our Location</h3>
+                    <div class="map-placeholder bg-dark rounded p-4 d-flex align-items-center justify-content-center" style="height: 200px;">
+                        <div class="text-center text-muted">
+                            <i class="fas fa-map-marker-alt fa-2x mb-2"></i>
+                            <p>Map Location</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="row align-items-center">
+                    <div class="col-md-6 text-md-start text-center">
+                        © 2024 Brauto Coffee. All rights reserved. | Serving Since 1950
+                    </div>
+                    <div class="col-md-6">
+                        <div class="footer-bottom-links">
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Terms of Service</a>
+                            <a href="#">Sitemap</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+ 
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+
+
+<script src="js/home.js"></script>
